@@ -30,7 +30,7 @@ object NocoBaseWebViewManager {
         settings.displayZoomControls = false
 
         // 初始缩放为 55%，可改为 65 / 75 微调
-        webView.setInitialScale(55)
+        webView.setInitialScale(110)
 
         settings.allowFileAccess = false
         settings.allowFileAccessFromFileURLs = false
