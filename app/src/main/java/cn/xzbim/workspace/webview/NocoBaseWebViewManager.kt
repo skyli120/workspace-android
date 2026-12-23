@@ -22,7 +22,14 @@ object NocoBaseWebViewManager {
 
         settings.useWideViewPort = true
         settings.loadWithOverviewMode = true
-        settings.setSupportZoom(false)
+
+        // 🚀 允许双指捏合缩放，但隐藏原生缩放按钮
+        settings.setSupportZoom(true)
+        settings.builtInZoomControls = true
+        settings.displayZoomControls = false
+
+        // 🚀 初始缩放比例设为 55%
+        webView.setInitialScale(55)
 
         settings.allowFileAccess = false
         settings.allowFileAccessFromFileURLs = false
