@@ -8,14 +8,12 @@ plugins {
 
 android {
     namespace = "cn.xzbim.workspace"
-    compileSdk {
-        version = release(37)
-    }
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "cn.xzbim.workspace"
         minSdk = 26
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 12
         versionName = "1.2.0"
 
